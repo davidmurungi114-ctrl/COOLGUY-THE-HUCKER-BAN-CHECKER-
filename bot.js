@@ -15,7 +15,7 @@ if (!BOT_TOKEN) {
 const OWNER = 'PROFESSOR COOLGUY';
 const BOT_USERNAME = '@coolguy_ban_checker_v2_bot';
 const BOT_LINK = 'https://t.me/coolguy_ban_checker_v2_bot';
-const WEBAPP_URL = 'https://davidmurungi114-ctrl.github.io/COOLGUY-BAN-CHECKER-BOT/';
+const WEBAPP_URL = 'https://davidmurungi114-ctrl.github.io/COOLGUY-THE-HUCKER-BAN-CHECKER-/';
 
 const bot = new Telegraf(BOT_TOKEN);
 const app = express();
