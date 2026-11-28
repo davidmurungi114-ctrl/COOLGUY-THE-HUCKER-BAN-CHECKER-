@@ -107,3 +107,6 @@ app.get('/', (req,res)=> res.json({ brand:'COOLGUY BAN CHECKER', owner:OWNER, st
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, ()=> console.log(`🐺 COOLGUY V2 SAFE BOT on ${PORT}`));
 bot.launch().then(()=> console.log('🐺 COOLGUY BAN CHECKER V2 SAFE ONLINE!'));
+
+process.once('SIGINT', () => bot.stop('SIGINT'));
+process.once('SIGTERM', () => bot.stop('SIGTERM'));
